@@ -1,0 +1,30 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: python stages/01_download.py
+    deps:
+    - path: stages/01_download.py
+      hash: md5
+      md5: d17292168b5b5fb43816955187dcac05
+      size: 729
+    outs:
+    - path: download/probes_and_drugs.csv
+      hash: md5
+      md5: c8a7a7900dea2cf715237c818a674c7e
+      size: 56532145
+  build:
+    cmd: python stages/02_build.py
+    deps:
+    - path: download/probes_and_drugs.csv
+      hash: md5
+      md5: c8a7a7900dea2cf715237c818a674c7e
+      size: 56532145
+    - path: stages/02_build.py
+      hash: md5
+      md5: 6b3f7f4c98cc7c6cf908dfa67edf9423
+      size: 1385
+    outs:
+    - path: brick/data.parquet
+      hash: md5
+      md5: 90f98c8187e8aae0b23daf79e21d79e3
+      size: 28175001

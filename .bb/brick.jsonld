@@ -1,0 +1,24 @@
+{
+  "@context": [
+    "http://www.w3.org/ns/csvw",
+    {
+      "schema": "https://schema.org/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "prov": "http://www.w3.org/ns/prov#"
+    }
+  ],
+  "@type": "schema:Dataset",
+  "schema:name": "probes-and-drugs-data",
+  "schema:description": "Probes & Drugs (P&D) is a public portal for small molecule probes and drugs. It integrates data on bioactivity, quality, and selectivity for thousands of chemical tools. This dataset provides a comprehensive overview of chemical probes and drugs, including their structures, targets, and bioactivity profiles. It aggregates data from various sources to offer a unified resource for chemical biology and drug discovery research. The data serves as a valuable tool for identifying high-quality chemical probes and understanding the landscape of bioactive compounds.",
+  "schema:keywords": ["chemical biology", "drug discovery", "chemical probes", "bioactivity", "pharmacology", "medicinal chemistry"],
+  "dcterms:license": "http://creativecommons.org/licenses/by/4.0/",
+  "schema:dateCreated": "2026-01-29",
+  "schema:version": "1.0.0",
+  "schema:creator": {"@type": "schema:Organization", "schema:name": "BioBricks.ai"},
+  "dcat:distribution": [{
+    "@type": "dcat:Distribution",
+    "dcat:downloadURL": "brick/data.parquet",
+    "dcat:mediaType": "application/x-parquet"
+  }]
+}

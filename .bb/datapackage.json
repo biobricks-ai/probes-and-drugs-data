@@ -1,0 +1,249 @@
+{
+  "@context": "http://www.w3.org/ns/csvw",
+  "tables": [{
+    "url": "brick/data.parquet",
+    "tableSchema": {
+      "columns": [
+        {
+          "name": "pdid",
+          "titles": "Probes & Drugs ID",
+          "dc:description": "Unique identifier in the Probes & Drugs portal.",
+          "datatype": "string",
+          "required": true
+        },
+        {
+          "name": "name",
+          "titles": "Compound Name",
+          "dc:description": "Common name of the compound.",
+          "datatype": "string"
+        },
+        {
+          "name": "smiles",
+          "titles": "SMILES",
+          "dc:description": "Simplified Molecular Input Line Entry System (SMILES) string.",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000018"
+        },
+        {
+          "name": "inchi",
+          "titles": "InChI",
+          "dc:description": "International Chemical Identifier.",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000113"
+        },
+        {
+          "name": "inchikey",
+          "titles": "InChIKey",
+          "dc:description": "Hashed version of the InChI.",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000059"
+        },
+        {
+          "name": "probe",
+          "titles": "Probe",
+          "dc:description": "Boolean indicating if the compound is considered a probe.",
+          "datatype": "boolean"
+        },
+        {
+          "name": "experimental_probe",
+          "titles": "Experimental Probe",
+          "dc:description": "Compound marked as a probe based on experimental evidence.",
+          "datatype": "boolean"
+        },
+        {
+          "name": "calculated_probe",
+          "titles": "Calculated Probe",
+          "dc:description": "Compound marked as a probe based on calculated properties.",
+          "datatype": "boolean"
+        },
+        {
+          "name": "available",
+          "titles": "Available",
+          "dc:description": "Availability status of the compound.",
+          "datatype": "string"
+        },
+        {
+          "name": "approved_drug",
+          "titles": "Approved Drug",
+          "dc:description": "Boolean indicating if the compound is an approved drug.",
+          "datatype": "boolean"
+        },
+        {
+          "name": "p&d_approved",
+          "titles": "P&D Approved",
+          "dc:description": "Approved by Probes & Drugs curation.",
+          "datatype": "boolean"
+        },
+        {
+          "name": "protac",
+          "titles": "PROTAC",
+          "dc:description": "Indicates if the compound is a PROTAC (Proteolysis Targeting Chimera).",
+          "datatype": "boolean"
+        },
+        {
+          "name": "covalent_binder",
+          "titles": "Covalent Binder",
+          "dc:description": "Indicates if the compound binds covalently.",
+          "datatype": "boolean"
+        },
+        {
+          "name": "biased_gpcr_ligand",
+          "titles": "Biased GPCR Ligand",
+          "dc:description": "Indicates if the compound is a biased GPCR ligand.",
+          "datatype": "boolean"
+        },
+        {
+          "name": "inorganic",
+          "titles": "Inorganic",
+          "dc:description": "Indicates if the compound is inorganic.",
+          "datatype": "boolean"
+        },
+        {
+          "name": "structural_alert",
+          "titles": "Structural Alert",
+          "dc:description": "Indicates presence of structural alerts.",
+          "datatype": "boolean"
+        },
+        {
+          "name": "pains_family_a",
+          "titles": "PAINS Family A",
+          "dc:description": "Pan-Assay Interference Compounds (PAINS) Family A.",
+          "datatype": "boolean"
+        },
+        {
+          "name": "pains_family_b",
+          "titles": "PAINS Family B",
+          "dc:description": "Pan-Assay Interference Compounds (PAINS) Family B.",
+          "datatype": "boolean"
+        },
+        {
+          "name": "pains_family_c",
+          "titles": "PAINS Family C",
+          "dc:description": "Pan-Assay Interference Compounds (PAINS) Family C.",
+          "datatype": "boolean"
+        },
+        {
+          "name": "aggregator",
+          "titles": "Aggregator",
+          "dc:description": "Indicates if the compound is a known aggregator.",
+          "datatype": "boolean"
+        },
+        {
+          "name": "obsolete",
+          "titles": "Obsolete",
+          "dc:description": "Indicates if the record is obsolete.",
+          "datatype": "boolean"
+        },
+        {
+          "name": "nuisance",
+          "titles": "Nuisance",
+          "dc:description": "Indicates if the compound is considered a nuisance compound.",
+          "datatype": "boolean"
+        },
+        {
+          "name": "no_targets",
+          "titles": "Number of Targets",
+          "dc:description": "Number of associated targets.",
+          "datatype": "integer"
+        },
+        {
+          "name": "drug_status",
+          "titles": "Drug Status",
+          "dc:description": "Status of the drug (e.g., approved, investigational).",
+          "datatype": "string"
+        },
+        {
+          "name": "cas",
+          "titles": "CAS RN",
+          "dc:description": "Chemical Abstracts Service Registry Number.",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000446"
+        },
+        {
+          "name": "synonyms",
+          "titles": "Synonyms",
+          "dc:description": "Alternative names for the compound.",
+          "datatype": "string"
+        },
+        {
+          "name": "mw",
+          "titles": "Molecular Weight",
+          "dc:description": "Molecular weight of the compound.",
+          "datatype": "number",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000216"
+        },
+        {
+          "name": "hba",
+          "titles": "Hydrogen Bond Acceptors",
+          "dc:description": "Number of hydrogen bond acceptors.",
+          "datatype": "integer"
+        },
+        {
+          "name": "hbd",
+          "titles": "Hydrogen Bond Donors",
+          "dc:description": "Number of hydrogen bond donors.",
+          "datatype": "integer"
+        },
+        {
+          "name": "rb",
+          "titles": "Rotatable Bonds",
+          "dc:description": "Number of rotatable bonds.",
+          "datatype": "integer"
+        },
+        {
+          "name": "rc",
+          "titles": "Ring Count",
+          "dc:description": "Number of rings.",
+          "datatype": "integer"
+        },
+        {
+          "name": "arc",
+          "titles": "Aromatic Ring Count",
+          "dc:description": "Number of aromatic rings.",
+          "datatype": "integer"
+        },
+        {
+          "name": "logp",
+          "titles": "LogP",
+          "dc:description": "Partition coefficient (LogP).",
+          "datatype": "number",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000251"
+        },
+        {
+          "name": "tpsa",
+          "titles": "TPSA",
+          "dc:description": "Topological Polar Surface Area.",
+          "datatype": "number",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000269"
+        },
+        {
+          "name": "fcsp3",
+          "titles": "Fsp3",
+          "dc:description": "Fraction of C atoms that are sp3 hybridized.",
+          "datatype": "number"
+        },
+        {
+          "name": "ncc",
+          "titles": "NCC",
+          "dc:description": "Number of Chiral Centers.",
+          "datatype": "integer"
+        },
+        {
+          "name": "lrs",
+          "titles": "LRS",
+          "dc:description": "Lipinski Rule Score (or similar compliance metric).",
+          "datatype": "number"
+        },
+        {
+          "name": "qed",
+          "titles": "QED",
+          "dc:description": "Quantitative Estimate of Drug-likeness.",
+          "datatype": "number"
+        }
+      ],
+      "primaryKey": "pdid",
+      "aboutUrl": "http://example.org/compound/{pdid}"
+    }
+  }],
+  "dc:conformsTo": "http://www.w3.org/ns/csvw"
+}

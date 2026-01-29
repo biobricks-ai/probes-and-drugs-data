@@ -1,0 +1,24 @@
+{
+  "@context": {
+    "prov": "http://www.w3.org/ns/prov#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "schema": "https://schema.org/"
+  },
+  "@type": "prov:Entity",
+  "prov:wasGeneratedBy": {
+    "@type": "prov:Activity",
+    "prov:wasAssociatedWith": "BioBricks.ai Agentic Builder",
+    "prov:startedAtTime": "2026-01-29T00:00:00Z"
+  },
+  "prov:wasDerivedFrom": {
+    "@type": "prov:Entity",
+    "schema:url": "https://www.probes-drugs.org/downloads/probes_and_drugs.csv.gz",
+    "schema:name": "Probes & Drugs Data Dump",
+    "dcterms:publisher": "Probes & Drugs Portal",
+    "dcterms:issued": "2026-01-29",
+    "dcterms:license": "http://creativecommons.org/licenses/by/4.0/",
+    "schema:citation": "Skuta, C., Popr, M., Muller, T. et al. Probes & Drugs portal: an interactive, open data resource for chemical biology. Nat Methods 14, 759–760 (2017). https://doi.org/10.1038/nmeth.4365"
+  },
+  "dcterms:accessRights": "Public",
+  "prov:generatedAtTime": "2026-01-29T00:00:00Z"
+}
