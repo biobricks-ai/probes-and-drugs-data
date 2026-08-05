@@ -1,0 +1,37 @@
+{
+  "@context": "../../context/source.context.jsonld",
+  "@type": "dcat:Dataset",
+  "@id": "https://biobricks.ai/bricks/probes-and-drugs-data",
+  "dcterms:title": "Probes & Drugs Portal - Compounds Export",
+  "dcterms:description": "Probes & Drugs (P&D) is a public portal integrating bioactive small-molecule probes and drugs with bioactivity, quality, and selectivity annotations. This BioBricks brick reformats the P&D standardized compounds export (pd_export_02_2025_compounds_standardized.csv, February 2025 release) downloaded from probes-drugs.org into parquet.",
+  "dcterms:license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "biobricks:licenseName": "CC BY-SA 4.0",
+  "biobricks:licenseClass": "share-alike",
+  "biobricks:merckCommercialUse": "conditional",
+  "biobricks:licenseEvidence": [
+    {
+      "source": "https://www.probes-drugs.org (site footer, fetched 2026-08-05)",
+      "quote": "The footer of the website contains a link labeled \"License\" that directs to https://creativecommons.org/licenses/by-sa/4.0/ (CC BY-SA 4.0).",
+      "confidence": "high"
+    },
+    {
+      "source": ".bb/provenance.jsonld",
+      "quote": "\"dcterms:license\": \"http://creativecommons.org/licenses/by/4.0/\"  (brick metadata recorded CC BY 4.0)",
+      "confidence": "low"
+    }
+  ],
+  "biobricks:reviewed": false,
+  "biobricks:reviewNotes": "Determined by annotation agent (Claude). The download stage (stages/01_download.py) pulls from www.probes-drugs.org, and the P&D website footer links its data License to CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). NOTE FOR HUMAN REVIEW: the brick's own .bb/provenance.jsonld and .bb/brick.jsonld both recorded CC BY 4.0, which conflicts with the authoritative site statement of CC BY-SA 4.0. I took the more restrictive authoritative value (share-alike). Commercial use is allowed under CC BY-SA but derivatives must be shared under the same license, hence conditional. A reviewer should confirm the current P&D license terms for the specific 02_2025 export.",
+  "dcterms:publisher": "Probes & Drugs Portal",
+  "dcterms:bibliographicCitation": "Skuta, C., Popr, M., Muller, T. et al. Probes & Drugs portal: an interactive, open data resource for chemical biology. Nat Methods 14, 759-760 (2017). https://doi.org/10.1038/nmeth.4365",
+  "prov:wasDerivedFrom": [
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://www.probes-drugs.org",
+      "dcterms:title": "Probes & Drugs Portal standardized compounds export (02_2025)",
+      "dcterms:license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "dcat:downloadURL": "https://www.probes-drugs.org/media/download/compounds/pd_export_02_2025_compounds_standardized.csv",
+      "dcterms:publisher": "Probes & Drugs Portal"
+    }
+  ]
+}
